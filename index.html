@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kia Accolades Guide</title>
+  <link rel="icon" type="image/png" href="Images/AWARD.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><img class="brand-logo" src="Images/kia_logo_white.svg" alt="Kia logo" /></a>
+      <a href="index.html">Vehicles</a>
+      <a href="index.html">Hybrid / Electric</a>
+      <a href="index.html">Sedan</a>
+      <nav class="navlinks">
+        <a href="index.html">Accolades</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero hero-video hero-bleed">
+    <div class="hero-inner">
+      <video autoplay muted loop playsinline class="hero-bg">
+        <source src="Images/KIA BACKGROUND.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Kia Accolades Guide</p>
+        <h1>Discover Kia Awards and Accolades</h1>
+        <p>Explore every Kia model, review verified recognition, and compare against top competitors in seconds.</p>
+        <a class="btn btn-solid" href="#modelGrid">Browse Models</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+
+    <section class="panel panel-plain">
+      <div class="panel-intro">
+        <h2>Why these accolades matter</h2>
+        <p>Awards help you quickly spot vehicles recognized for safety, quality, long-term value, and everyday family usability.</p>
+      </div>
+      <div class="controls">
+        <label class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="Search model or competitor" />
+        </label>
+        <select id="sort">
+          <option value="lineup">Lineup order (Sedans to EVs)</option>
+          <option value="awards">Most accolades</option>
+          <option value="newest">Newest model year</option>
+          <option value="suv">SUVs</option>
+          <option value="electrified">Hybrids / EVs</option>
+          <option value="sedan">Sedans</option>
+          <option value="name">A-Z model name</option>
+        </select>
+      </div>
+      <div id="modelGrid" class="grid"></div>
+      <div id="emptyState" class="empty-state" hidden>No models matched your search. Try a different model name or competitor.</div>
+    </section>
+
+    <footer>
+      Awards/references reflect sources reviewed on May 5, 2026. Replace placeholders with final brand-approved imagery before launch.
+    </footer>
+  </main>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
